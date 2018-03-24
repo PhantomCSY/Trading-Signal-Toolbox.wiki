@@ -14,7 +14,7 @@
 ## 2. position2signal - 仓位-交易信号转换函数：
 调用方法：`position2signal(position)`
 > 输出变量：\
-> **position**: 1d-array-like; 0-1表示的仓位序列。\
+> **position**: 1d-array-like; 0-1表示的仓位序列。
 ***
 > 输出变量：\
 > **signal**: list; 将position转化为 [-1, 0, 1] 型的交易信号。-1表示卖出，1表示买入，0表示仓位不变。举例：position = [0, 1, 1, 1, 0, 0]，对应的signal = [0, 1, 0, 0, -1, 0]。
