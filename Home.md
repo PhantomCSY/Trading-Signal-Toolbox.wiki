@@ -13,7 +13,7 @@
 
 ## 2. position2signal - 仓位-交易信号转换函数：
 调用方法：`position2signal(position)`
-> 输出变量：\
+> 输入变量：\
 > **position**: 1d-array-like; 0-1表示的仓位序列。
 ***
 > 输出变量：\
@@ -21,7 +21,7 @@
 
 ## 3. evaluate_signal - 交易信号评价函数：
 调用方法：`evaluate_signal(asset_value, strategy_value, position, period)`
-> 输出变量：\
+> 输入变量：\
 > **asset_value**: DataFrame; 须包换交易品种的**'close', 'high', 'low'**三个字段\
 > **strategy_value**: 1d-array-like; 策略净值，可通过back_test函数获得。\
 > **position**: 1d-array-like; 0-1表示的仓位序列。\
